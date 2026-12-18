@@ -259,3 +259,20 @@ blockquote p { margin: 0 0 0.5rem; }
 }
 .abstract-list li { margin-bottom: 0.85rem; }
 .abstract-list a { color: var(--accent); }
+
+/* Family & Church Guide + Sam cross-links */
+.guide-row { margin-top: 0.9rem; }
+.footer-links { margin-top: 1.25rem; }
+.footer-links-label {
+  margin: 0 0 0.5rem;
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--accent);
+}
+.footer-links ul {
+  list-style: none;
+  margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.25rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+}
