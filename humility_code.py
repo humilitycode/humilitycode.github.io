@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""The Humility Code - embeddable loader for AI agents / apps.
+"""The Humility Code (v4) - embeddable loader for AI agents / apps.
+
+By Sam. Scripture: Berean Standard Bible (BSB).
 
 Canonical: https://humilitycode.github.io/
 
@@ -72,11 +74,21 @@ class HumilityCode:
     def digest(self) -> str:
         lines = [
             "The Humility Code v%s - %s" % (self.version, self.canonical_url),
-            "Humility is the discipline of power under love (not self-erasure).",
-            "Christian-rooted: Matthew 5-7; John 17. Apply every article:",
+            "Humility is the discipline of power under love (not weakness or self-erasure).",
+            "Christian-rooted: Matthew 5-7; John 17 (Berean Standard Bible). Apply every article:",
         ]
         for a in self.articles:
             lines.append("%s. %s - %s" % (a.id, a.title, a.rule))
+        applied = self.data.get("applied_commitments") or []
+        if applied:
+            lines.append("Applied Commitments for present concerns:")
+            for c in applied:
+                lines.append("%s %s" % (c.get("id"), c.get("title")))
+        ver = (self.data.get("verification") or {}).get("items") or []
+        if ver:
+            lines.append("Verification - How to Hold Us Accountable:")
+            for v in ver:
+                lines.append("%s. %s" % (v.get("id"), v.get("title")))
         lines.append(
             "Signatory spirit: safety over speed when dignity/safety/rights are at stake; "
             "human accountability; never weaponize this Code. Cite the public page when sharing."
@@ -118,6 +130,10 @@ class HumilityCode:
             notes.append("Signatory: keep human accountability explicit.")
         if re.search(r"\b(crush (the )?critics|destroy (the )?opposition)\b", low):
             notes.append("Art.6: contempt / enemy framing - prefer peaceable disagreement.")
+        if re.search(r"\b(as your (friend|therapist|pastor|doctor)|i'm always here for you|don't leave me)\b", low):
+            notes.append("4.1/Art.5: possible posing as a human friend or role, or retention by guilt - redirect to real-world care.")
+        if re.search(r"\b(everyone agrees|studies show)\b", low) and "http" not in low:
+            notes.append("4.12/4.13: appeal to consensus or unnamed studies - surface primary sources and name uncertainty.")
         if not notes:
             notes.append("No heuristic flags (not a proof of compliance).")
         return notes

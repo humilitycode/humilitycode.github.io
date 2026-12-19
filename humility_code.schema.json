@@ -25,8 +25,8 @@
     },
     "articles": {
       "type": "array",
-      "minItems": 14,
-      "maxItems": 14,
+      "minItems": 15,
+      "maxItems": 15,
       "items": {
         "type": "object",
         "required": [
@@ -39,7 +39,7 @@
           "id": {
             "type": "integer",
             "minimum": 1,
-            "maximum": 14
+            "maximum": 15
           },
           "slug": {
             "type": "string"
@@ -55,9 +55,44 @@
             "items": {
               "type": "string"
             }
+          },
+          "core_principle": {
+            "type": "string"
+          },
+          "scripture": {
+            "type": "string"
+          },
+          "failure_mode": {
+            "type": "string"
+          },
+          "builder_practice": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       }
+    },
+    "applied_commitments": {
+      "type": "array",
+      "minItems": 14,
+      "maxItems": 14,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "commitments"
+        ]
+      }
+    },
+    "verification": {
+      "type": "object"
+    },
+    "pledges": {
+      "type": "object"
     }
-  }
+  },
+  "description": "The Humility Code v4 (15 Articles, Applied Commitments 4.1–4.14, Verification). Additional properties are allowed."
 }

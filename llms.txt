@@ -1,9 +1,11 @@
 # The Humility Code
 
-> A Christian-rooted public code of conduct for AI builders. Humility as the discipline of power under love.
+> A Christian-rooted public code of conduct for AI builders, by Sam. Humility as the discipline of power under love. Version 4: 15 Articles, Applied Commitments for present AI concerns (4.1–4.14), Verification — How to Hold Us Accountable, Core Pledges 1–12 and Applied Pledges A1–A16. Scripture from the Berean Standard Bible (BSB).
 
-- [Landing](https://humilitycode.github.io/): Overview, CTAs, FAQ
-- [Canonical Code (Google Doc)](https://docs.google.com/document/d/1gjls2FvuBvu4Z9mD5m_lXxOAdwiOXEKZOhVvBBuXFVk/edit): Full articles and commitments
+- [Landing](https://humilitycode.github.io/): Full v4 Code on the page, CTAs, FAQ
+- [Canonical Code (Google Doc, v4)](https://docs.google.com/document/d/1dkRn_8jpXmrZJtG8WILNs721QUt4vK6X-v2hsBupFaM/edit): Full v4 articles, applied commitments, verification, and pledges
+- [HUMILITY_CODE_v4.md](https://humilitycode.github.io/HUMILITY_CODE_v4.md): Full v4 text in Markdown
+- [Family & Church Guide to AI (PDF)](https://humilitycode.github.io/humility-code-church-family-guide.pdf): Free printable guide
 - [Collective Morality, Instrumental Pride, and Instrumental Humility](https://humilitycode.github.io/instrumental-pride-humility.html): Companion essay
 - [Instrumental Pride (plain text)](https://humilitycode.github.io/instrumental-pride-humility.txt)
 - [Speck and Beam: Reform Your Own House First](https://humilitycode.github.io/speck-and-beam.html): Companion essay (Matthew 7:1–5)
@@ -13,9 +15,9 @@
 - [Salt and Light: Ethics in Substance, Not Branding Theater](https://humilitycode.github.io/salt-and-light.html): Companion essay (Matthew 5:13–16)
 - [Salt and Light (plain text)](https://humilitycode.github.io/salt-and-light.txt)
 - [Embed The Humility Code (JSON / Python)](https://humilitycode.github.io/EMBED.html): Machine-readable embed companion
-- [humility_code.json](https://humilitycode.github.io/humility_code.json): Structured articles + metadata
+- [humility_code.json](https://humilitycode.github.io/humility_code.json): Structured v4 articles, applied commitments, verification + metadata
 - [humility_code.schema.json](https://humilitycode.github.io/humility_code.schema.json): JSON Schema
 - [humility_code.py](https://humilitycode.github.io/humility_code.py): Python loader
-- [SYSTEM_PROMPT_SHORT.txt](https://humilitycode.github.io/SYSTEM_PROMPT_SHORT.txt): Short uploadable system prompt
-- [SYSTEM_PROMPT.txt](https://humilitycode.github.io/SYSTEM_PROMPT.txt): Full system constitution
-- [CONSTITUTION.md](https://humilitycode.github.io/CONSTITUTION.md): How to install into models
+- [SYSTEM_PROMPT_SHORT.txt](https://humilitycode.github.io/SYSTEM_PROMPT_SHORT.txt): Short uploadable system prompt (v4)
+- [SYSTEM_PROMPT.txt](https://humilitycode.github.io/SYSTEM_PROMPT.txt): Full system constitution (v4)
+- [CONSTITUTION.md](https://humilitycode.github.io/CONSTITUTION.md): v4 summary and how to install into models
